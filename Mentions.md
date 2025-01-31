@@ -1,4 +1,4 @@
-[Home](https://github.com/knaw-huc/Dexter/wiki)
+[Home](https://github.com/knaw-huc/Dexter/wiki/Dexter)
 
 Hennie Brugman, Norah Karrouche , Sebastiaan van Daalen, Sterre Houtzager , Marijke Kunst, Bas Leenknegt, Wonu Veys, ‘Dexter. A web application for creating and sharing references across disciplines and collections’, _CLARIAH Conference_, Leiden, 13 June 2024. 
 
