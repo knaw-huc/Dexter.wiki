@@ -1,4 +1,4 @@
-- Introduction
-- Overview
-- Learn
-- Mentions
+- [Introduction](https://github.com/knaw-huc/Dexter/wiki/Introduction)
+- [Overview](https://github.com/knaw-huc/Dexter/wiki/Overview)
+- [Learn](https://github.com/knaw-huc/Dexter/wiki/Learn)
+- [Mentions](https://github.com/knaw-huc/Dexter/wiki/Mentions)
