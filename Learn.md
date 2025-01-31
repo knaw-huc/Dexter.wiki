@@ -1,3 +1,5 @@
+[Home](https://github.com/knaw-huc/Dexter/wiki) [Mentions](https://github.com/knaw-huc/Dexter/wiki/Mentions)
+
 # Instruction
 
 ## Importing a source from the Wereldmuseum collection 
