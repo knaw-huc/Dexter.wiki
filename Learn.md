@@ -1,4 +1,4 @@
-[Home](https://github.com/knaw-huc/Dexter/wiki) [Mentions](https://github.com/knaw-huc/Dexter/wiki/Mentions)
+[Home](https://github.com/knaw-huc/Dexter/wiki/Dexter) [Mentions](https://github.com/knaw-huc/Dexter/wiki/Mentions)
 
 # Instruction
 
