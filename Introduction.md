@@ -1,1 +1,3 @@
+[Home](https://github.com/knaw-huc/Dexter/wiki)     [Overview](https://github.com/knaw-huc/Dexter/wiki/Overview)
+
 Dexter is a tool that allows you to organize and annotate sources in a corpus. This can be done by manually adding sources to a corpus and/or by having them automatically included in the corpus. The tool is particularly helpful for scholars who work with heterogenous sources, both digitized and non-digitized. 
